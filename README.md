@@ -9,18 +9,19 @@ This repository showcases two core projects that demonstrate my abilities in mat
 ---
 ##  Project 1: PowerWorld 7-Bus Optimization
 *A simulation project focused on resolving severe under-voltage and restoring reactive power margins at zero capital cost.*
-<img width="1275" height="1650" alt="12" src="https://github.com/user-attachments/assets/d8df0cc7-365d-4572-90d0-ecc443b503e1" />
-<img width="1275" height="1650" alt="11" src="https://github.com/user-attachments/assets/8b0e1ef1-69a3-4621-ac46-449042c19de6" />
-<img width="1275" height="1650" alt="10" src="https://github.com/user-attachments/assets/8d87597a-3aaa-4ad7-b2c5-e4e0c45d0474" />
-<img width="1275" height="1650" alt="9" src="https://github.com/user-attachments/assets/ad52ba8d-5d6b-4f83-a4e6-03c9173f7c7a" />
-<img width="1275" height="1650" alt="8" src="https://github.com/user-attachments/assets/b8627e44-53ec-4aee-a077-2cba0d31b4ed" />
-<img width="1275" height="1650" alt="7" src="https://github.com/user-attachments/assets/0c85b42d-a5a9-487a-9b4e-238a42e27ee6" />
-<img width="1275" height="1650" alt="6" src="https://github.com/user-attachments/assets/c0b4252e-3ebf-4b41-8a61-2b9742cd9915" />
-<img width="1275" height="1650" alt="5" src="https://github.com/user-attachments/assets/6617b66c-a927-47e9-b907-a644ae506c11" />
-<img width="1275" height="1650" alt="4" src="https://github.com/user-attachments/assets/16216036-3c82-4f3c-84a5-3ace654249cc" />
-<img width="1275" height="1650" alt="3" src="https://github.com/user-attachments/assets/41fef7bb-f6fd-4a27-919b-5b9937620ed9" />
-<img width="1275" height="1650" alt="2" src="https://github.com/user-attachments/assets/4a9f7a56-fa24-4b33-9d5f-f3b7b6d5e3e9" />
-<img width="1275" height="1650" alt="1" src="https://github.com/user-attachments/assets/14063226-1896-4aea-99a9-3a0f6d2ecad4" />
+<img width="1275" height="1650" alt="12" src="https://github.com/user-attachments/assets/5c9b9570-1baa-4f73-8a41-e6cbbb8b36d1" />
+<img width="1275" height="1650" alt="11" src="https://github.com/user-attachments/assets/f2d09868-9c98-4e5a-a828-575a69712060" />
+<img width="1275" height="1650" alt="10" src="https://github.com/user-attachments/assets/9593111e-5222-4a61-8718-a7280d72a0ae" />
+<img width="1275" height="1650" alt="9" src="https://github.com/user-attachments/assets/75524903-ee7c-4a6d-8903-9cc9646f8ef2" />
+<img width="1275" height="1650" alt="8" src="https://github.com/user-attachments/assets/1cf6ceb4-273b-44d6-b98c-d4985565bddb" />
+<img width="1275" height="1650" alt="7" src="https://github.com/user-attachments/assets/b16154ac-5532-4d07-8fb2-22d8e8fc8046" />
+<img width="1275" height="1650" alt="6" src="https://github.com/user-attachments/assets/e6e71bf5-a776-4ef9-a1dd-da74ff05d3d5" />
+<img width="1275" height="1650" alt="5" src="https://github.com/user-attachments/assets/d7763073-8c0e-4a2f-a5e9-c5a40691f043" />
+<img width="1275" height="1650" alt="4" src="https://github.com/user-attachments/assets/cdc1767c-c810-420c-9712-7a25ae311cdc" />
+<img width="1275" height="1650" alt="3" src="https://github.com/user-attachments/assets/c0ede2ee-3df5-4ff2-aade-02babf9fd8fb" />
+<img width="1275" height="1650" alt="2" src="https://github.com/user-attachments/assets/23773558-4982-4de6-9f69-519eea43406e" />
+<img width="1275" height="1650" alt="1" src="https://github.com/user-attachments/assets/597b4777-b9e6-4475-88a1-b64ead4f37c2" />
+
 ---
 ##  Project 2: MATLAB Load Flow Study (Gauss-Seidel)
 *A custom algorithm to calculate steady-state operating parameters, bus voltages, and line power flows.*
